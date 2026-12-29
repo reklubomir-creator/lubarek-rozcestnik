@@ -1,4 +1,4 @@
-# Lubarek.cz – rozcestník 1.0.6
+# Lubarek.cz – rozcestník 1.0.7
 
 Statická veřejná stránka s odkazy na ověřené funkční aplikace. Bez databáze, trackerů nebo placených služeb. Soukromé a pracovní aplikace, prototypy a nefunkční adresy nejsou v katalogu. Změny seznamu prováděj v index.html. Nepoužívej kořenovou doménu jako GitHub user site: samostatný projekt chrání původní adresy ostatních repozitářů. DNS wildcard a existující subdomény zůstávají nedotčeny.
 
@@ -13,3 +13,5 @@ Statická veřejná stránka s odkazy na ověřené funkční aplikace. Bez data
 1.0.5: monogram LR a klikatelné náhledy rozpracovaných projektů ze skutečných ukázkových rozhraní.
 
 1.0.6: rozbalovací návod přidání webových aplikací na plochu pro iOS/iPadOS a Android.
+
+1.0.7: odkazy Amytis, Kreslení a Kouzelná minutka přesměrovány na ověřené vlastní HTTPS domény.
