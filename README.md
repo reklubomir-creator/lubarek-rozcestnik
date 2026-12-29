@@ -1,2 +1,3 @@
-# lubarek-rozcestnik
-Veřejný rozcestník funkčních aplikací a projektů Lubarek.cz
+# Lubarek.cz – rozcestník 1.0.0
+
+Statická veřejná stránka s odkazy na ověřené funkční aplikace. Bez databáze, trackerů nebo placených služeb. Soukromé a pracovní aplikace, prototypy a nefunkční adresy nejsou v katalogu. Změny seznamu prováděj v index.html. Nepoužívej kořenovou doménu jako GitHub user site: samostatný projekt chrání původní adresy ostatních repozitářů. DNS wildcard a existující subdomény zůstávají nedotčeny.
