@@ -2,7 +2,7 @@
 Requires reportlab and Pillow. No network calls, no prefilled payment amount.
 """
 from pathlib import Path
-import re
+import re, json, base64
 from PIL import Image, ImageDraw
 from reportlab.graphics.barcode.qrencoder import QRCode, QRErrorCorrectLevel
 ROOT=Path(__file__).resolve().parents[1]
@@ -30,3 +30,8 @@ for key,note in apps:
     destination=ROOT/'assets'/'support'/f'{key}.png'
     im.save(destination,optimize=True)
     print(key,side,payload)
+
+# Atomic public data snapshot consumed only upon opening the in-app dialog.
+names={k:n for k,n in re.findall(r"^\s*(\w+): \['([^']+)',",(ROOT/'podpora.js').read_text(),re.M)}
+manifest={"schema":1,"account":ACCOUNT,"apps":{key:{"name":names[key],"message":note,"qr":"data:image/png;base64,"+base64.b64encode((ROOT/"assets"/"support"/f"{key}.png").read_bytes()).decode()} for key,note in apps}}
+(ROOT/"support-data.json").write_text(json.dumps(manifest,ensure_ascii=False,separators=(",",":"))+"\n")

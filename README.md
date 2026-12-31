@@ -1,4 +1,4 @@
-# Lubarek.cz – rozcestník 1.0.10
+# Lubarek.cz – rozcestník 1.0.11
 
 Statická veřejná stránka s odkazy na ověřené funkční aplikace. Bez databáze, trackerů nebo placených služeb. Soukromé a pracovní aplikace, prototypy a nefunkční adresy nejsou v katalogu. Změny seznamu prováděj v index.html. Nepoužívej kořenovou doménu jako GitHub user site: samostatný projekt chrání původní adresy ostatních repozitářů. DNS wildcard a existující subdomény zůstávají nedotčeny.
 
@@ -21,3 +21,5 @@ Statická veřejná stránka s odkazy na ověřené funkční aplikace. Bez data
 1.0.9: sdílecí náhled pouze čtvercový monogram LR bez textu.
 
 1.0.10: nenápadné srdíčko a centrální dobrovolná podpora aplikací s QR platbou bez povinné částky; nezávislé místní QR obrázky, bez externí služby. Score má zvláštní text pro provoz. QR účet je stejný jako na mapě Letovic, výslovně schválený majitelem.
+
+1.0.11: QR podpora se otevírá přímo v aplikacích v přístupném dialogu. Společný statický support-data.json poskytuje jednolitě číslo účtu, zprávy a ověřené PNG QR; žádný vzdálený skript se nespouští. Při chybě načtení lze akci zopakovat nebo výslovně otevřít původní stránku.
